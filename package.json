@@ -1,0 +1,22 @@
+{
+  "name": "scalable-web-app",
+  "version": "1.0.0",
+  "description": "Scalable Web App with Authentication & Dashboard",
+  "main": "server/index.js",
+  "scripts": {
+    "dev": "npx concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && nodemon index.js",
+    "client": "cd client && npm run dev",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "start:server": "cd server && node index.js",
+    "start:client": "cd client && npm run dev",
+    "dev:separate": "echo 'Run in separate terminals: npm run start:server (Terminal 1) and npm run start:client (Terminal 2)'"
+  },
+  "keywords": ["react", "nextjs", "express", "mongodb", "jwt", "authentication"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
+
