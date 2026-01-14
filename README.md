@@ -60,7 +60,7 @@ A full-stack web application built with Next.js (frontend) and Node.js/Express (
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yuvrajsingh833/Task-Creator-Web-App.git
+   git clone https://github.com/Nikanwar3/Task-Creator-Web-App.git
    cd Task-Creator-Web-App
    ```
 
