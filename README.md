@@ -2,6 +2,18 @@
 
 A full-stack web application built with Next.js (frontend) and Node.js/Express (backend), featuring user authentication, profile management, and task CRUD operations.
 
+## 🎥 Project Demo Video
+▶️ Watch here: https://drive.google.com/file/d/1oFDN94riM4CEFYh380xGAV7qNd4LkRJW/view
+
+This demo showcases:
+- User signup & login with JWT authentication
+- Protected dashboard access
+- Profile fetch & update
+- Task CRUD operations
+- Search & filter functionality
+- Logout & route protection
+- Responsive UI across devices
+
 ## Features
 
 ### Frontend
